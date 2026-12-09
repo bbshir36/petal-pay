@@ -1,0 +1,20 @@
+[
+  {
+    "id": "rail",
+    "title": "Weekend routes",
+    "description": "Explore a new corner of town.",
+    "discount": "15% off rail trips",
+    "image": "/assets/offers/travel.svg",
+    "button": "Sample travel offer",
+    "active": true
+  },
+  {
+    "id": "cinema",
+    "title": "Screen time",
+    "description": "A little extra for movie night.",
+    "discount": "Two seats for less",
+    "image": "/assets/offers/movies.svg",
+    "button": "Sample cinema offer",
+    "active": true
+  }
+]
