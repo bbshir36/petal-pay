@@ -64,20 +64,22 @@ small {
   object-fit: contain;
 }
 header {
+  position: relative;
   height: calc(var(--header-height) + var(--top));
   padding: var(--top) 6px 0;
   background: var(--header);
   display: grid;
-  grid-template-columns: 44px 1fr 44px;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
   align-items: center;
+  justify-items: center;
 }
 header strong {
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 6px;
-  font-size: 21px;
-  letter-spacing: -0.8px;
+  gap: 4px;
+  min-width: 0;
 }
 header button,
 .scanTop button,
@@ -91,13 +93,13 @@ header button,
   letter-spacing: 1.1px;
   padding: 5px 7px;
   border-radius: 5px;
-  background: #233e34;
+  
   color: white;
   display: inline-block;
   vertical-align: middle;
 }
 header .tag {
-  margin-left: 4px;
+  margin-left: 0;
 }
 .searchWrap {
   background: var(--header);
@@ -587,4 +589,11 @@ dialog input:not([type='radio']) {
     animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;
   }
+}
+
+header .brand-logo {
+  width: 230px;
+  height: 85px;
+  max-width: 100%;
+  object-fit: contain;
 }

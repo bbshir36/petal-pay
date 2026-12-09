@@ -20,8 +20,9 @@
   font-size: 23px;
 }
 .lockBrand img {
-  width: 32px;
-  height: 32px;
+  width: 350px;
+  height: 230px;
+  object-fit: contain;
 }
 .lockBody {
   display: grid;

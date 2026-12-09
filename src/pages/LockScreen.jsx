@@ -53,9 +53,8 @@ export function LockScreen() {
   return (
     <main className="lock">
       <div className="lockBrand">
-        <img src={l.logo} alt="" />
-        {config.brand.name}
-      </div>
+     <img src={l.logo} alt={config.brand.name} />
+     </div>
       <div className="lockBody">
         <div className="lockSeal">
           <LockKeyhole />
@@ -82,17 +81,12 @@ export function LockScreen() {
           </>
         ) : (
           <>
-            <button onClick={() => submit('')}>Open public demo</button>
+            <button onClick={() => submit('')}>Open Application</button>
             <p>{error}</p>
           </>
         )}
       </div>
-      <footer>
-        <b className="tag">SANDBOX</b>{' '}
-        {l.enabled
-          ? 'Private demonstration application'
-          : 'Public demonstration application'}
-      </footer>
+      
     </main>
   )
 }

@@ -8,9 +8,9 @@ const rows = (folder, entries) =>
 export const config = {
   // Branding shown throughout the app and in the install manifest.
   brand: {
-    name: 'Petal Pay',
-    shortName: 'Petal',
-    logo: '/assets/branding/petal.svg',
+    name: 'Amazon Pay',
+    shortName: 'Amazon',
+    logo: '/assets/branding/amazon.png',
   },
   // Keys map directly to CSS custom properties and override variables.css defaults.
   theme: {
@@ -107,6 +107,6 @@ export const config = {
     lockoutMs: 60000,
     heading: 'Enter your passcode',
     subtitle: 'Unlock your private payment sandbox.',
-    logo: '/assets/branding/petal.svg',
+    logo: '/assets/branding/amazon.png',
   },
 }

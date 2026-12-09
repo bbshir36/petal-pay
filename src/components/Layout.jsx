@@ -20,7 +20,7 @@ export function Icon({ src }) {
     />
   )
 }
-export const Badge = () => <b className="tag">SANDBOX</b>
+export const Badge = () => <b className="tag"></b>
 export function Header({ back }) {
   const nav = useNavigate(),
     { lock } = useAuth()
@@ -34,9 +34,12 @@ export function Header({ back }) {
         <span />
       )}
       <strong>
-        <Icon src={c.brand.logo} />
-        {c.brand.name}
-        <Badge />
+        <img
+  className="brand-logo"
+  src={c.brand.logo}
+  alt={c.brand.name}
+/>
+<Badge/>
       </strong>
       {back ? (
         <button aria-label="Close" onClick={() => nav('/')}>
